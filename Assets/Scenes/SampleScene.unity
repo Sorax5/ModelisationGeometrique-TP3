@@ -462,7 +462,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VolumetricTree
   size: 20
-  maxDepth: 5
+  maxDepth: 8
   maxTime: 5
   minDepthGizmo: 0
   maxDepthGizmo: 2
